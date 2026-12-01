@@ -16,7 +16,7 @@ from pydantic import (
 from typing_extensions import TypedDict
 
 
-POLICY = "版权按版次决定，重复的最高版次内容不一致时隔离整条图片。"
+POLICY = "版权按版次决定；撤销公告只影响其点名的销售区，同版次冲突只冻结争议区，弃权区仍按最新授权保留。"
 STAGE = "rights_revision"
 
 
